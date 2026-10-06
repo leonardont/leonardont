@@ -19,7 +19,6 @@ education:
     - ongoing master's in computer engineering at Universidade Estadual de Campinas
     - bachelor of technology in digital games at Faculdade de Tecnologia de Americana
 focus: full stack development
-current: learning react.js advanced patterns and testing library; playing Detroit: Become Human
 interests: software development, technology, video games
 fun_facts: i'm a creative developer who loves games. my favorite hobby is playing them!
 ```
