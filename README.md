@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Bungee&size=30&letterSpacing=0.05em&duration=2000&pause=4000&color=CABEFFFF&center=true&vCenter=true&width=650&height=70&lines=Hey%2C+I'm+Leonardo!+%F0%9F%91%8B;I'm+a+full+stack+dev+%F0%9F%96%A5%EF%B8%8F;A+game+developer+%F0%9F%8E%AE;And+a+video+game+enthusiast+%F0%9F%91%BE;Feel+free+to+connect+with+me!+%F0%9F%A5%B3" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Oswald&weight=500&size=24&pause=1000&color=FFFFFF&background=0D1117&center=true&vCenter=true&width=435&lines=Hey%2C+I'm+Leonardo!+%F0%9F%91%8B%F0%9F%99%82;I'm+a+full+stack+developer+%F0%9F%92%BB;A+video+game+developer+%F0%9F%8E%AE;and+enthusiast+%F0%9F%91%BE%F0%9F%95%B9%EF%B8%8F;Feel+free+to+connect+with+me!+%F0%9F%8C%8E%F0%9F%93%A2" alt="Typing SVG" /></a>
 
 <br/>
 
